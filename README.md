@@ -6,16 +6,18 @@
 
 ## Supported operating-system detection
 
-The script identifies client and server editions by build number and reports the detected SKU, release, build, architecture, server role, and available audit capabilities. Its version mapping recognizes:
+The script identifies client and server editions by build number and reports the detected SKU, release, build, architecture, server role, and available audit capabilities. The support list below reflects Microsoft lifecycle status as of December 23, 2026. Support dates can vary by edition and servicing channel.
 
-| Family | Detected build range |
-| --- | --- |
-| Windows 10 | `10240` through `21999` client builds |
-| Windows 11 | `22000` and later client builds, including 24H2 (`26100`) and 25H2 (`26200`) |
-| Windows Server 2016 | `14393` through `17762` server builds |
-| Windows Server 2019 | `17763` through `20347` server builds |
-| Windows Server 2022 | `20348` through `26099` server builds |
-| Windows Server 2025 | `26100` and later server builds |
+| Supported family or release | Build | Lifecycle notes |
+| --- | --- | --- |
+| Windows 11 25H2 or later | `26200` and later client builds | Current Windows 11 release; later releases are reported under this family until their build mapping is added. |
+| Windows 11 24H2 | `26100` client builds | Included only for Enterprise and Education editions; Home and Pro support ended October 13, 2026. |
+| Windows Server 2025 | `26100` and later server builds | Supported through November 14, 2034. |
+| Windows Server 2022 | `20348` through `26099` server builds | Supported through October 14, 2031. |
+| Windows Server 2019 | `17763` through `20347` server builds | Extended support through January 9, 2029. |
+| Windows Server 2016 | `14393` through `17762` server builds | Extended support through January 12, 2027. |
+
+Client releases before Windows 11 24H2 and Windows 11 24H2 Home/Pro are identified as unsupported rather than reported as current. Confirm edition-specific lifecycle status in the [Microsoft Lifecycle](https://learn.microsoft.com/en-us/lifecycle/) catalog.
 
 ## What it checks
 
