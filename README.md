@@ -10,8 +10,8 @@ The script identifies client and server editions by build number and reports the
 
 | Family | Detected build range |
 | --- | --- |
-| Windows 10 | `10240` through `21999` |
-| Windows 11 | `22000` and later client builds |
+| Windows 10 | `10240` through `21999` client builds |
+| Windows 11 | `22000` and later client builds, including 24H2 (`26100`) and 25H2 (`26200`) |
 | Windows Server 2016 | `14393` through `17762` server builds |
 | Windows Server 2019 | `17763` through `20347` server builds |
 | Windows Server 2022 | `20348` through `26099` server builds |
